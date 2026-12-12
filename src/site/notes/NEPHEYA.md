@@ -16,7 +16,7 @@
 ***
 ***
 
-# <font color="#c0504d"><u>ORIGINE</u></font>
+## <font color="#c0504d"><u>ORIGINE</u></font>
 
 L'origine de Nepheya prends place quand une entité apparaît, puis deux autres à ses côtés:
 
@@ -34,7 +34,7 @@ Mais c'est encore confus, c'est comme ça qu'est enseigné l'origine du monde sc
 --- 
 
 
-# <font color="#c0504d"><u>GUERRES</u></font>
+## <font color="#c0504d"><u>GUERRES</u></font>
 
 Durant l'histoire de Pancris, plusieurs guerres ont eu lieu avec l'évolution des peuples et de l'histoire. Trois grandes guerres sont notables cependant étant les plus grosses que Nepheya ait connu, notamment pour la conception de certaine chose.
 
@@ -51,7 +51,7 @@ Bien après la deuxième guerre, et donc la plus récente, s'est faite à cause 
 ---
 
 
-# <font color="#c0504d"><u>LES POUVOIRS</u></font>
+## <font color="#c0504d"><u>LES POUVOIRS</u></font>
 
 Le niveau social de Nepheya dépend encore aujourd'hui d'une bonne partie si la personne est née avec un pouvoir ou non. Avant c'était à cause de la méconnaissance, et on les pensait divin, mais aujourd'hui même en sachant comment ils fonctionnent grâce à l'étude du [[Zecht\|Zecht]], ils gardent une position "supérieur" ayant des capacités hors normes.
 
