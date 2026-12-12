@@ -25,7 +25,7 @@ L'origine de Nepheya prends place quand une entité apparaît, puis deux autres 
 - [[Joyd\|Joyd]] - Maître de l'Univers. Créateur de la terre ferme, de l'espace et du maintiens des lois universel. Beaucoup pense que c'est le premier à être apparue.
 
 Personne ne sait comment et où ils sont apparue, certains pensent que c'est de nulle part, comme une genre d'explosion de matière, mais une théorie émergeante commence à peut-être trouver de la véracité: tout trois sont des fils du [[Vide\|Vide]].
-Il n'en reste pas moins qu'ils sont arrivés et ont tout trois créer Nepheya, composé d'une île principale appelé [[Pancris\|Pancris]]. Le [[Zecht\|Zecht]], particule à l'origine des pouvoirs semble avoir été façonnés par Joyd mais, cela n'expliquerait pas leur pouvoirs, il semblerait donc que la circulation de cette particule proviennent d'un tout autre concept.
+Il n'en reste pas moins qu'ils sont arrivés et ont tout trois créer Nepheya, composé d'une île principale appelé [[Pancris\|Pancris]]. Le [[Pouvoirs & Capacités/Zecht\|Zecht]], particule à l'origine des pouvoirs semble avoir été façonnés par Joyd mais, cela n'expliquerait pas leur pouvoirs, il semblerait donc que la circulation de cette particule proviennent d'un tout autre concept.
 
 Aujourd'hui, on connait un peu leur pouvoirs et ça ne fait que poser des questions. Celui de Joyd et Alara ne sont jamais réapparue, pourtant celui d'Elstrom si, réapparaissant dans la [[Personages/FAMILLE ELEMENTAIRE\|famille élémentaire]] mais pas à la même force d'antan, tout le monde en est sûre malgré les efforts que les gens ont pu faire pour atteindre son niveau. Après avoir créer le monde, ils sont restés extérieurs à la vie de Nepheya, laissant le monde poursuivre son chemin. 
 Mais l'histoire est encore confus, c'est comme ça qu'est enseigné l'origine du monde, mais les motivations et l'apparitions des êtres vivants dotés d'intelligences est encore très flous.
@@ -54,9 +54,9 @@ En l'an 1371, bien après la deuxième guerre, et donc la plus récente, est app
 
 ## <font color="#c0504d"><u>LES POUVOIRS</u></font>
 
-Le niveau social de Nepheya dépend encore aujourd'hui d'une bonne partie si la personne est née avec un pouvoir ou non. Au tout début de Nepheya c'était à cause de la méconnaissance, et on les pensait divin, mais environ depuis la guerre de Technialoy, avec les avancées scientifique dessus même en sachant comment ils fonctionnent grâce à l'étude du [[Zecht\|Zecht]], ils gardent une position "supérieur" ayant des capacités hors normes.
+Le niveau social de Nepheya dépend encore aujourd'hui d'une bonne partie si la personne est née avec un pouvoir ou non. Au tout début de Nepheya c'était à cause de la méconnaissance, et on les pensait divin, mais environ depuis la guerre de Technialoy, avec les avancées scientifique dessus même en sachant comment ils fonctionnent grâce à l'étude du [[Pouvoirs & Capacités/Zecht\|Zecht]], ils gardent une position "supérieur" ayant des capacités hors normes.
 
-Beaucoup d'alternatives ont été trouvés cependant depuis la création de Nepheya, pour palier au manque de pouvoir pouvant facilement amener à l'équivalent d'un combattant utilisateur de pouvoir. (Voir [[Puissances du Monde\|Puissances du Monde]].)
+Beaucoup d'alternatives ont été trouvés cependant depuis la création de Nepheya, pour palier au manque de pouvoir pouvant facilement amener à l'équivalent d'un combattant utilisateur de pouvoir. (Voir [[Pouvoirs & Capacités/Puissances du Monde\|Puissances du Monde]].)
 
 Avec toutes ces émergences de capacités, de styles, d'apprentissage et tout ce qui s'en rapproche, depuis plusieurs générations une instance fut créer pour ne pas revivre un Bellis ou même surtout  un Abruptio: La [[Soria Divisée\|Soria Divisée]]. Elle légifère l'entièreté du monde et des crises urgente, chaque personne y étant ayant une vision différente des situations, de leur objectifs, de la moral. 
 
