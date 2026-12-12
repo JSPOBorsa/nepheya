@@ -41,7 +41,7 @@ Durant l'histoire de Pancris, plusieurs guerres ont eu lieu avec l'évolution de
 ### [[BELLIS\|BELLIS]]
 La plus ancienne guerre. Une présence sombre est apparue, créer des [[abysses\|abysses]]. Il s'enclencha alors une énorme guerre avec cette entité et ceux qui voulait s'y opposer... ou s'y allier. Les pays tels qu'on les connais n'étaient pas encore debout, alors les gens ont bougés. Ceux qui ne luttaient pas contre cette présence ont fait des mouvements de masses et grâce à ça, l'émergence des pays sont nés pas autant que ceux d'aujourd'hui, mais tous ont cette origine sauf [[Siever/Sievertomic\|Sievertomic]] et [[Gurkocia\|Gurkocia]]. Cette guerre a desséchée cette dernière. 
 
-#### [[TECHNIALOY\|TECHNIALOY]]
+### [[TECHNIALOY\|TECHNIALOY]]
 C'est avec cette guerre que Sievertomic s'est créer. Derrière la forêt de Dendimak, il y avait des gens vivant dans cette région, se cachant du reste du monde, des gens qui redoutaient encore une fois une guerre comme Bellis. Mais une guerre civil éclata par des gens voulant connecter et montrer la région au reste du monde. Ceux ne voulant pas ont pris les armes, voulant rester discret dans ce monde. Dans tout ça une femme est sortie du lot, partisante de rester incognito. Elle s'est érigée à la tête du pays après cette guerre, faisant proliférer le pays en discrétion.
 
 ### [[ABRUTIO\|ABRUTIO]]
