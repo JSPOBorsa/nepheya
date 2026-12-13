@@ -1,6 +1,12 @@
 {
   "/": [
     "NEPHEYA",
-    "MAP"
+    "MAP",
+    "Pouvoirs & Capacités"
+  ],
+  "/Pouvoirs & Capacités": [
+    "Zecht",
+    "Puissances du Monde",
+    "Stradla"
   ]
 }
