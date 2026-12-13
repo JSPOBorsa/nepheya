@@ -4,7 +4,7 @@
 
 <div align="center">
 
-![Stradla.png\|417](/img/user/Images/Stradla.png)
+![Stradla.png\|390](/img/user/Images/Stradla.png)
 
 </div>
 
