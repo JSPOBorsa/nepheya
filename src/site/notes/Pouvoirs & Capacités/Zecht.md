@@ -6,7 +6,7 @@
 
 Le monde de Nepheya n'est pas très différent de ce qu'on l'on connait en terme de science, de matériaux trouvables et d'éléments. Même si les noms peuvent différés, leur relations et interactions avec le reste du monde est similaires au notre.
 Mais une particule se rajoute à celle déjà existantes. Le Zecht. Sa forme n'est pas connus, elle est représenter souvent par une boule comme tout le reste, à ce niveau de taille les formes deviennent toutes des sphères. En revanche ses propriétés elles, sont étudiées. Il s'agit de la particule qui permets de créer la magie dans Nepheya. Les objets, les êtres, les structures magiques ont quasiment toutes du Zecht qui permettent leur propriétés magique. Les humains avec pouvoirs ont une plus grosse accumulations de Zecht à la naissance, c'est pour cela qu'ils obtiennent des pouvoirs, c'est tout.
-Le Zecht réagit aussi très bien avec la [[Stradla\|Stradla]], amenant au principe de [[Pouvoirs & Capacités/Puissances du Monde\|résonnance]].
+Le Zecht réagit aussi très bien avec la [[Pouvoirs & Capacités/Stradla\|Stradla]], amenant au principe de [[Pouvoirs & Capacités/Puissances du Monde\|résonnance]].
 
 ***
 
