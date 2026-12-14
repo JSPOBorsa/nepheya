@@ -4,4 +4,4 @@
 
 ![nepheya-timeline.png\|700](/img/user/nepheya-timeline.png)
 
-[Télécharger la frise complète en HD](frise-complete.png)
+[Télécharger la frise complète en HD](nepheya-timeline.png)
