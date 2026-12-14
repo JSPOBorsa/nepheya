@@ -6,6 +6,6 @@ Avec le temps, certaines personnes ont trouvé des moyens autre que les pouvoirs
 
 Ces moyens sont:
 
-- La [[résonnance\|résonnance]] notamment par le [[Pouvoirs & Capacités/Stradla\|Stradla]].
+- La [[Pouvoirs & Capacités/Résonance\|résonance]] notamment par le [[Pouvoirs & Capacités/Stradla\|Stradla]].
 - Les [[techniques d'armes et l'héritage des ancêtres\|techniques d'armes et l'héritage des ancêtres]].
 - Les [[3 Arts du Vivant\|3 Arts du Vivant]].
