@@ -30,4 +30,13 @@ La résonance interne est ce qu'utilise les [[3 Arts du Vivant\|3 Arts du Vivant
 
 La résonance interne est la plus fréquente chez les utilisateurs de pouvoirs. En effet, deux paliers distincts peuvent se percevoir. On ne savait pas vraiment comment ces paliers se débloquait avant, mais maintenant on sait que c'est par une résonnance interne. Les utilisateurs de pouvoirs peuvent arriver à deux conditions:
 
-###
+### <font color="#8db3e2">Zechy:</font>
+Cette condition est ce qu'on appelle le dépassement de pouvoir. C'est une amélioration du pouvoir, quelqu'un qui arrive à activer le Zechy, voit son pouvoir s'améliorer. Pas constamment, juste dans ce "mode". Cela épuise le corps de l'activer constamment. A ce jour seul [[Raika Covnen\|une personne]] est connue pour l'activer constamment.
+<font color="#d99694">(A titre d'exemple: Si quelqu'un à le pouvoir de la glace, il va pouvoir atteindre le zéro absolu)</font>
+
+### <font color="#8db3e2">Zetl:</font>
+Le Zetl est une autre condition. Celle-ci permets de changer son environnement grâce à son pouvoir à un environnement avantageux pour l'utilisateur. Si deux personnes utilise cette capacités, plusieurs paramètre rendre en compte. Il peut y avoir des synergies, 2 Zetl qui agissent en même temps, mais le plus souvent la personne qui a une résonance plus performante dominera le terrain. Pour simplifier, on peut dire la plus forte avec son pouvoir. C'est une technique qui consomme aussi un peu d'énergie.
+<font color="#d99694">(A titre d'exemple: Un pouvoir qui permets de créer des objets va changer le terrain en atelier géant)</font>
+
+
+A noter que le Zetl est atteignable pour tout les pouvoirs, mais le Zechy reste encore à déterminer, il semblerait que certains n'est qu'une amplification de leur pouvoir, pas de réel changement.
