@@ -36,7 +36,7 @@ Mais l'histoire est encore confus, c'est comme ça qu'est enseigné l'origine du
 
 ## <font color="#c0504d"><u>GUERRES</u></font>
 
-Durant l'histoire de Pancris, plusieurs guerres ont eu lieu avec l'évolution des peuples et de l'histoire. Trois grandes guerres sont notables cependant étant les plus grosses que Nepheya ait connu, notamment pour le monde qu'on connait aujourd'hui. Pour plus de détails historique voir la [[Frise chronologique\|frise chronologique]].
+Durant l'histoire de Pancris, plusieurs guerres ont eu lieu avec l'évolution des peuples et de l'histoire. Trois grandes guerres sont notables cependant étant les plus grosses que Nepheya ait connu, notamment pour le monde qu'on connait aujourd'hui. Pour plus de détails historique voir la [[Histoire/Frise chronologique\|frise chronologique]].
 
 ### [[BELLIS\|BELLIS]]
 La plus ancienne guerre. Une présence sombre est apparue, créer des [[abysses\|abysses]]. Il s'enclencha alors une énorme guerre avec cette entité et ceux qui voulait s'y opposer... ou s'y allier. Les pays tels qu'on les connais n'étaient pas encore debout, alors les gens ont bougés. Ceux qui ne luttaient pas contre cette présence ont fait des mouvements de masses et grâce à ça, l'émergence des pays sont nés, mais pas autant que ceux d'aujourd'hui. Tous ont cette origine sauf [[Siever/Sievertomic\|Sievertomic]] et [[Gurkocia\|Gurkocia]]. Cette guerre a desséchée cette dernière. 
