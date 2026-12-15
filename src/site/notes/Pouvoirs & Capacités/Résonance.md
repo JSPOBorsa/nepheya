@@ -3,7 +3,7 @@
 ---
 
 Le principe de résonance fut inconnue pendant un bon moment, il fut découvert et réellement étudié/appris après la guerre de [[TECHNIALOY\|Technialoy]] indépendamment de celle-ci, et donc par la même occasion la vraie nature que pouvait offrir le [[Pouvoirs & Capacités/Stradla\|Stradla]].
-C'est grâce à cette découverte que la période de [[Histoire/Frise chronologique#<font color=" D9C232">Les périodes</font>\|l'émergence des lames]] et [[Histoire/Frise chronologique#<font color=" D9C232">Les périodes</font>\|l'âge d'or des Armes]] sont apparues, ce fut l'explosion de manieurs d'armes hors normes et donc du début de [[L'Héritage des Lames\|l'Héritage des Lames]]. Ce ut une des plus grandes découverte pour l'utilisation de [[Pouvoirs & Capacités/Zecht\|Zecht]] et d'égaler la puissance d'utilisateurs de pouvoirs.
+C'est grâce à cette découverte que la période de [[Histoire/Frise chronologique#<font color=" D9C232">Les périodes</font>\|l'émergence des lames]] et [[Histoire/Frise chronologique#<font color=" D9C232">Les périodes</font>\|l'âge d'or des Armes]] sont apparues, ce fut l'explosion de manieurs d'armes hors normes et donc du début de [[Pouvoirs & Capacités/L'Héritage des Lames\|l'Héritage des Lames]]. Ce ut une des plus grandes découverte pour l'utilisation de [[Pouvoirs & Capacités/Zecht\|Zecht]] et d'égaler la puissance d'utilisateurs de pouvoirs.
 
 ***
 
@@ -26,7 +26,7 @@ Ce qui fait que la résonance des utilisateurs de pouvoirs est très souvent ris
 
 ## L'interne
 
-La résonance interne est ce qu'utilise les [[3 Arts du Vivant\|3 Arts du Vivant]]. C'est une résonnance qui doit se faire par une sorte de connexion avec soi-même. Cette résonance qui se fait par l'accord ds particules en soit, ne va jamais jusqu'au seuil de l'OverDit, mais les capacités donné sont aussi pas si grande que ça.
+La résonance interne est ce qu'utilise les [[3 Arts du Vivant\|3 Arts du Vivant]]. C'est une résonance qui doit se faire par une sorte de connexion avec soi-même. Cette résonance qui se fait par l'accord des particules en soit, ne va jamais jusqu'au seuil de l'OverDit, mais les capacités données sont aussi pas si grande que ça.
 
 La résonance interne est la plus fréquente chez les utilisateurs de pouvoirs. En effet, deux paliers distincts peuvent se percevoir. On ne savait pas vraiment comment ces paliers se débloquait avant, mais maintenant on sait que c'est par une résonnance interne. Les utilisateurs de pouvoirs peuvent arriver à deux conditions:
 

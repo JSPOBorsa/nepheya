@@ -18,6 +18,18 @@ Nepheya et surtout [[Pancris\|Pancris]] fut bâtie principalement grâce à 3 gu
 ***
 # <font color="#B8E0D7">ÈRES</font>
 
+L'histoire de Nepheya se découpe en 4 ères, la plupart délimités par les guerres principales. 
+
+## Lostys
+> rererererere
+
+
+## Foral
+
+## Katas
+
+## Zoina
+
 ***
 # <font color="#D9C232">Les périodes</font>
 
