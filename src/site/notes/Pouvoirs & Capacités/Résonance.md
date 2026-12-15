@@ -20,4 +20,14 @@ Les utilisateurs de pouvoirs eux ont plus de mal de résonner avec des armes (ou
 
 L'overDit est un état d'une personne qui a une effusion de Zecht trop importante. Elle reste la plupart du temps plus ou moins incontrôlable, mais qu'elle le soit ou non ce n'est pas ça le problème. C'est que rien qu'une seule attaque épuise le corps énormément et l'abîme pas mal, il n'est pas fait pour contenir une aussi grande quantité de particules.
 
-Ce qui fait que la résonance des utilisateurs de pouvoirs est très souvent risqué car avec leur abondance de particules, ce seuil peut vite être atteint. les [[3 Arts du Vivant\|3 Arts du Vivant]] est une résonance plus passive, ces arts ont du mal à atteindre le seuil mais ce n'est pas le cas du Stradla. Même si les races ont des seuils d'OverDit différent, ça ne change pas grand chose, c'est assez minime pour que le Stradla ignore ça et atteigne le seuil rapidement.
+Ce qui fait que la résonance des utilisateurs de pouvoirs est très souvent risqué car avec leur abondance de particules, ce seuil peut vite être atteint. Même si les races ont des seuils d'OverDit différent, ça ne change pas grand chose, c'est assez minime pour que le Stradla ignore ça et atteigne le seuil rapidement.
+
+***
+
+## L'interne
+
+La résonance interne est ce qu'utilise les [[3 Arts du Vivant\|3 Arts du Vivant]]. C'est une résonnance qui doit se faire par une sorte de connexion avec soi-même. Cette résonance qui se fait par l'accord ds particules en soit, ne va jamais jusqu'au seuil de l'OverDit, mais les capacités donné sont aussi pas si grande que ça.
+
+La résonance interne est la plus fréquente chez les utilisateurs de pouvoirs. En effet, deux paliers distincts peuvent se percevoir. On ne savait pas vraiment comment ces paliers se débloquait avant, mais maintenant on sait que c'est par une résonnance interne. Les utilisateurs de pouvoirs peuvent arriver à deux conditions:
+
+###

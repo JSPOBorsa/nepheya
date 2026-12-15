@@ -16,7 +16,7 @@
 ***
 ***
 
-## <font color="#c0504d"><u>ORIGINE</u></font>
+# <font color="#c0504d"><u>ORIGINE</u></font>
 
 L'origine de Nepheya prends place quand une entité apparaît, puis deux autres à ses côtés:
 
@@ -34,7 +34,7 @@ Mais l'histoire est encore confus, c'est comme ça qu'est enseigné l'origine du
 --- 
 
 
-## <font color="#c0504d"><u>GUERRES</u></font>
+# <font color="#c0504d"><u>GUERRES</u></font>
 
 Durant l'histoire de Pancris, plusieurs guerres ont eu lieu avec l'évolution des peuples et de l'histoire. Trois grandes guerres sont notables cependant étant les plus grosses que Nepheya ait connu, notamment pour le monde qu'on connait aujourd'hui. Pour plus de détails historique voir la [[Histoire/Frise chronologique\|frise chronologique]].
 
@@ -52,7 +52,7 @@ En l'an 1453, bien après la deuxième guerre, et donc la plus récente, est app
 --- 
 ---
 
-## <font color="#c0504d"><u>LES POUVOIRS</u></font>
+# <font color="#c0504d"><u>LES POUVOIRS</u></font>
 
 Le niveau social de Nepheya dépend encore aujourd'hui d'une bonne partie si la personne est née avec un pouvoir ou non. Au tout début de Nepheya c'était à cause de la méconnaissance, et on les pensait divin, mais environ depuis la guerre de Technialoy, avec les avancées scientifique dessus même en sachant comment ils fonctionnent grâce à l'étude du [[Pouvoirs & Capacités/Zecht\|Zecht]], ils gardent une position "supérieur" ayant des capacités hors normes.
 
