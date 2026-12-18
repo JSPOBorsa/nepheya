@@ -2,11 +2,17 @@
   "/": [
     "NEPHEYA",
     "MAP",
-    "Pouvoirs & Capacités"
+    "Pouvoirs & Capacités",
+    "Histoire"
   ],
   "/Pouvoirs & Capacités": [
-    "Zecht",
     "Puissances du Monde",
-    "Stradla"
+    "Pouvoirs",
+    "Zecht",
+    "Stradla",
+    "Résonance"
+  ],
+  "/Histoire": [
+    "Frise chronologique"
   ]
 }
